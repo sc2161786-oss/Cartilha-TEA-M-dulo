@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descobrindo o TEA - Cartilha Educativa</title>
+    <style>
+        :root {
+            --primary: #1a365d;
+            --secondary: #2b6cb0;
+            --success: #2f855a;
+            --warning: #c05621;
+            --bg-light: #f7fafc;
+            --text-dark: #2d3748;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #ffffff;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 4px solid var(--secondary);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .subtitle-institucional {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #718096;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            color: var(--primary);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            color: #4a5568;
+            font-weight: 500;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .manifesto {
+            background-color: var(--primary);
+            color: white;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .grid-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--secondary);
+        }
+
+        .card h2 {
+            color: var(--primary);
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .card ul {
+            list-style-type: none;
+        }
+
+        .card ul li {
+            margin-bottom: 12px;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .card ul li::before {
+            content: "•";
+            color: var(--secondary);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        /* Cores customizadas para seções específicas */
+        .card.caracteristicas { border-top-color: var(--success); }
+        .card.caracteristicas ul li::before { color: var(--success); }
+        
+        .card.sinais { border-top-color: var(--warning); }
+        .card.sinais ul li::before { color: var(--warning); }
+
+        .mitos-verdades-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 15px;
+        }
+
+        .col-mito { color: #c53030; }
+        .col-verdade { color: #2f855a; }
+
+        .potencialidades-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .tag {
+            background-color: #edf2f7;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        footer {
+            background-color: var(--primary);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .creditos {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.2);
+            font-size: 0.85rem;
+            color: #cbd5e0;
+        }
+
+        @media (max-width: 768px) {
+            .mitos-verdades-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <p class="subtitle-institucional">Centro Universitário Módulo</p>
+        <h1>Descobrindo o TEA</h1>
+        <p class="tagline">Informação, inclusão e respeito em linguagem acessível.</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="manifesto">
+            "Informar é o primeiro passo. Acolher transforma, incluir faz o mundo melhor."
+        </div>
+
+        <div class="grid-info">
+            
+            <div class="card">
+                <h2>01. O que é TEA?</h2>
+                <p>O Transtorno do Espectro Autista (TEA) é uma condição do neurodesenvolvimento que afeta a comunicação, a interação social e o comportamento.</p>
+                <br>
+                <p>Cada pessoa com TEA é única, com suas próprias habilidades, desafios e formas de perceber o mundo.</p>
+                <br>
+                <strong>TEA não é doença. É uma forma diferente de estar no mundo.</strong>
+            </div>
+
+            <div class="card caracteristicas">
+                <h2>02. Principais Características</h2>
+                <ul>
+                    <li>Dificuldades na comunicação verbal e não-verbal.</li>
+                    <li>Dificuldades na interação social e em compreender regras sociais.</li>
+                    <li>Comportamentos repetitivos e interesses restritos.</li>
+                    <li>Sensibilidade sensorial (sons, luzes, texturas, cheiros, sabores).</li>
+                    <li>Necessidade de rotinas e previsibilidade.</li>
+                </ul>
+            </div>
+
+            <div class="card sinais">
+                <h2>03. Sinais de Atenção</h2>
+                <ul>
+                    <li>Atraso na fala ou ausência de respostas ao nome.</li>
+                    <li>Pouco contato visual.</li>
+                    <li>Não demonstra interesse por outras crianças.</li>
+                    <li>Movimentos repetitivos (balancear, bater palmas, rodar objetos).</li>
+                    <li>Sensibilidade exagerada a sons, luzes ou texturas.</li>
+                    <li>Apego excessivo à rotina.</li>
+                </ul>
+                <p style="margin-top: 15px; font-size: 0.9rem; font-style: italic;">* A avaliação profissional é essencial para o diagnóstico.</p>
+            </div>
+
+            <div class="card">
+                <h2>04. Direitos Garantidos por Lei</h2>
+                <ul>
+                    <li><strong>Lei nº 12.764/2012:</strong> Institui a Política Nacional de Proteção dos Direitos da Pessoa com TEA.</li>
+                    <li><strong>Lei nº 13.146/2015:</strong> Estatuto da Pessoa com Deficiência.</li>
+                    <li>Direito à educação inclusiva.</li>
+                    <li>Direito à saúde e ao atendimento adequado.</li>
+                    <li>Direito à inclusão social e ao respeito.</li>
+                </ul>
+            </div>
+
+            <div class="card" style="grid-column: span 1;">
+                <h2>05. Mitos e Verdades</h2>
+                <div class="mitos-verdades-grid">
+                    <div class="col-mito">
+                        <strong>Mito:</strong>
+                        <p style="font-size:0.9rem;">"Pessoas com TEA não sentem emoções ou não querem contato."</p>
+                    </div>
+                    <div class="col-verdade">
+                        <strong>Verdade:</strong>
+                        <p style="font-size:0.9rem;">"Sentem de forma intensa e muitas desejam interação, mas encontram barreiras na comunicação."</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>06. Como Podemos Ajudar?</h2>
+                <ul>
+                    <li>Respeite o tempo e o espaço da pessoa.</li>
+                    <li>Use uma comunicação clara e objetiva.</li>
+                    <li>Seja paciente e compreensivo.</li>
+                    <li>Respeite as diferenças e celebre as habilidades.</li>
+                    <li>Promova ambientes acessíveis e acolhedores.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>07. Onde Buscar Apoio?</h2>
+                <ul>
+                    <li>Equipes multiprofissionais (psicólogos, terapeutas ocupacionais, fonoaudiólogos).</li>
+                    <li>Centros de referência e apoio à inclusão.</li>
+                    <li>Escolas inclusivas e grupos de apoio familiar.</li>
+                    <li>Serviços de saúde pública (SUS), Associações e ONGs.</li>
+                </ul>
+            </div>
+
+            <div class="card" style="border-top-color: #4a5568;">
+                <h2>Você Sabia?</h2>
+                <p>Pessoas com TEA podem ter habilidades incríveis em áreas como:</p>
+                <div class="potencialidades-tags">
+                    <span class="tag">Memória</span>
+                    <span class="tag">Atenção aos Detalhes</span>
+                    <span class="tag">Pensamento Lógico</span>
+                    <span class="tag">Criatividade</span>
+                    <span class="tag">Honestidade</span>
+                    <span class="tag">Foco</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div style="text-align: center; margin: 40px 0; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+            <h3>Conclusão</h3>
+            <p style="max-width: 700px; margin: 15px auto text-align: center;">
+                Cada pessoa com TEA é única. Cada história importa. Cada inclusão transforma vidas. Informação gera empatia. Empatia gera inclusão. Juntos por um mundo mais acolhedor!
+            </p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p><strong>Este material é educativo e informativo.</strong></p>
+        <p>Em caso de dúvidas ou necessidade de avaliação, procure um profissional qualificado.</p>
+        
+        <div class="creditos">
+            <p>Discentes do Curso de Terapia Ocupacional - Centro Universitário Módulo</p>
+            <p>Valéria Cristina Teixeira | Mariana C. Prado | Bruna B. Biguetti | Julia Mellany</p>
+        </div>
+    </footer>
+
+</body>
+</html>
